@@ -22,6 +22,8 @@ To use the unified framework you first create a class that will represent the da
             }
         }
 
+>Note that every object automatically gets an ID which is stored in the string ObjectID which is inherited.
+
 As seen above, to implement a unified database object you inherit from UnifiedIMObject<T>, where T is the implementation class. You also need to add the [UnifiedCollection(collectionName)] attribute. Now that we created out template for the database, we will need to tell it to which database to connect. Normally you do this on application startup.
 
      
