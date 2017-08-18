@@ -111,8 +111,8 @@ With a referenced property you can create list or object properties on a databas
 
             ...
             [BsonIgnore]
-            [UnifiedIMReference("IntegerProperty", typeof(UIMTestObject2), "SomeIntProperty")]
-            public TSList<UIMTestObject2> Referenced { get; set; } = new TSList<UIMTestObject2>();
+            [UnifiedIMReference("IntegerProperty", typeof(TestDatabaseObject2 ), "SomeIntProperty")]
+            public TSList<TestDatabaseObject2 > Referenced { get; set; } = new TSList<TestDatabaseObject2 >();
        }
 
        public class TestDatabaseObject2 : UnifiedIMObject<TestDatabaseObject2>
