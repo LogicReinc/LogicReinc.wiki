@@ -127,7 +127,7 @@ Now each instance of a TestDatabaseObject will have its Referenced list filled w
 > _Note that at the moment we need to make sure the property is not commited to the actual database. Currently UnifiedFramework has no shared-ignore attribute. This will be added in the future._
 
 ## Performance
-The unified framework is extremely fast for smaller collections or when you need to high performant system when it comes to database changes due to the non-existent update time. Querying can be slower if datasets get larger (>100k objects per collection) and in those cases you should rethink how you're using the framework. By clever use of References you can reduce querying time by a lot. A possible scenario could be:
+The unified framework is extremely fast for smaller collections or when you need a high performance system when it comes to database changes due to the non-existent update time. Querying can be slower if datasets get larger (>100k objects per collection) and in those cases you should rethink how you're using the framework. By clever use of References you can reduce querying time by a lot. A possible scenario could be:
 > Each user of your site has a dashboard with messages on them. Due to the large amount of users this is a huge collection.
 
 By adding a reference between the user object and the message object you can have the messages directly available by reference without any querying required. The data is just there.
